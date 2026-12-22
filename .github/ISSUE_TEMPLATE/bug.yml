@@ -1,0 +1,42 @@
+name: Bug report
+description: Something looks, sounds or behaves differently from the PlayStation game, or the demo stops
+body:
+  - type: dropdown
+    id: version
+    attributes:
+      label: Version
+      options:
+        - Cartridge, English
+        - Cartridge, Japanese
+        - 64DD, English
+        - 64DD, Japanese
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Release
+      description: The name of the release you downloaded or built
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Played on
+      placeholder: N64 with SummerCart64 / EverDrive 64 X7 / MiSTer / ares 148
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where in the game
+      placeholder: The place, what you did just before, and whether it happens every time
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: A photo or a video helps. If a screen with text appears after a crash, include all of it. No ROMs or game files, please.
+    validations:
+      required: true
