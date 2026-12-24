@@ -6,6 +6,8 @@ train to the exit of the city. It is not the final build, and things can change 
 It is not made, approved or supported by Square Enix, Sony or Nintendo. There is no game data here: you need disc 1 of
 your copy of the game (USA, or the Japanese International version). It must not be sold.
 
+The demo is expected on December 25, 2026 at 00:00 BRT (03:00 UTC). The download will be on this page.
+
 ## What you need
 
 - Disc 1 as a .bin and .cue.
