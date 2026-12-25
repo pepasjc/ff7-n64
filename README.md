@@ -6,13 +6,15 @@ train to the exit of the city. It is not the final build, and things can change 
 It is not made, approved or supported by Square Enix, Sony or Nintendo. There is no game data here: you need disc 1 of
 your copy of the game (USA, or the Japanese International version). It must not be sold.
 
-The demo is expected on December 25, 2026 at 00:00 BRT (03:00 UTC). The download will be on this page.
+**Build the demo in your browser: https://pepasoft.com/games/ff7-n64/builder/**
+
+About the demo: https://pepasoft.com/games/ff7-n64/
 
 ## What you need
 
-- Disc 1 as a .bin and .cue.
+- Disc 1 as a .bin file, and Chrome on a PC to convert it.
 - A Nintendo 64 with the Expansion Pak and a flash cartridge that takes 64 MB ROMs, or a MiSTer, or the ares emulator.
-- For the 64DD version: a SummerCart64, or an emulator with 64DD support.
+- For the 64DD version: a 64DD, a SummerCart64 or a MiSTer, and a 64DD IPL file, which is not included.
 
 ## Reporting a bug
 
