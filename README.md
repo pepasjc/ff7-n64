@@ -14,7 +14,8 @@ About the demo: https://pepasoft.com/games/ff7-n64/
 
 - Disc 1 as a .bin file, and Chrome on a PC to convert it.
 - A Nintendo 64 with the Expansion Pak and a flash cartridge that takes 64 MB ROMs, or a MiSTer, or the ares emulator.
-- For the 64DD version: a 64DD, a SummerCart64 or a MiSTer, and a 64DD IPL file, which is not included.
+- For the 64DD version: a 64DD, a SummerCart64, an EverDrive-64 PRO or a MiSTer, and a 64DD IPL file, which is not
+  included.
 
 ## Reporting a bug
 
